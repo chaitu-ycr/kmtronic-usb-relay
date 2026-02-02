@@ -1,6 +1,6 @@
 [project]
 name = "kmtronic-usb-relay"
-version = "26.0.0"
+version = "26.0.1"
 description = "Python library for KMTronic USB Relay"
 license = { file = "LICENSE" }
 readme = "README.md"
