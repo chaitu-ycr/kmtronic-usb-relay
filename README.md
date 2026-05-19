@@ -1,15 +1,15 @@
 # kmtronic-usb-relay
 
-This project is a Python package for controlling KMTronics USB relay boards. It provides a simple interfaces to interact with the relays, allowing you to turn them on and off programmatically.
+This project is a Python package for controlling KMTronic USB relay boards. It provides a simple interface to interact with relays, allowing you to turn them on and off programmatically.
 
-It also includes a GUI and FastApi implementation for easy control of the relays.
+It also includes a GUI and FastAPI implementation for easy control of the relays.
 
 ## usage
 
 ### kmtronic_usb_relay_gui
 
 ```cmd
-python -m src.kmtronic_usb_relay.four_channel_relay_gui
+python -m kmtronic_usb_relay.four_channel_relay_gui
 ```
 
 ![kmtronic_usb_relay_gui](https://chaitu-ycr.github.io/kmtronic-usb-relay/images/four_channel_relay_gui.png)
@@ -17,7 +17,7 @@ python -m src.kmtronic_usb_relay.four_channel_relay_gui
 ### four_channel_relay_app
 
 ```cmd
-python -m src.kmtronic_usb_relay.four_channel_relay_app
+python -m kmtronic_usb_relay.four_channel_relay_app
 ```
 
 ## [source manual](https://chaitu-ycr.github.io/kmtronic-usb-relay/source-manual)

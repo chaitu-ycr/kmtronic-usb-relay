@@ -18,7 +18,7 @@ classifiers = [
 ]
 dependencies = [
     "pyserial",
-    "customtkinter",
+    "dearpygui",
     "fastapi[all]",
     "nicegui[native]",
 ]
@@ -57,6 +57,10 @@ line-length = 120
 [tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
 
 [build-system]
 requires = ["hatchling"]
