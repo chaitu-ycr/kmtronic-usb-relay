@@ -12,7 +12,7 @@ It also includes a GUI and FastApi implementation for easy control of the relays
 python -m src.kmtronic_usb_relay.four_channel_relay_gui
 ```
 
-![kmtronic_usb_relay_gui](https://chaitu-ycr.github.io/kmtronic-usb-relay/images/four_channel_relay_gui.png)
+![kmtronic_usb_relay_gui](https://auto-py-utils.github.io/kmtronic-usb-relay/images/four_channel_relay_gui.png)
 
 ### four_channel_relay_app
 
@@ -20,4 +20,4 @@ python -m src.kmtronic_usb_relay.four_channel_relay_gui
 python -m src.kmtronic_usb_relay.four_channel_relay_app
 ```
 
-## [source manual](https://chaitu-ycr.github.io/kmtronic-usb-relay/source-manual)
+## [source manual](https://auto-py-utils.github.io/kmtronic-usb-relay/source-manual)

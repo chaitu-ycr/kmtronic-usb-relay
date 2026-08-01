@@ -1,9 +1,9 @@
 site_name: kmtronic-usb-relay
-site_url: https://chaitu-ycr.github.io/kmtronic-usb-relay/
+site_url: https://auto-py-utils.github.io/kmtronic-usb-relay/
 site_description: "Package for controlling KMTronics USB relay boards"
-site_author:  chaitu-ycr
-repo_name: "chaitu-ycr/kmtronic-usb-relay"
-repo_url: https://github.com/chaitu-ycr/kmtronic-usb-relay
+site_author:  auto-py-utils
+repo_name: "auto-py-utils/kmtronic-usb-relay"
+repo_url: https://github.com/auto-py-utils/kmtronic-usb-relay
 edit_uri: blob/main/
 
 nav:

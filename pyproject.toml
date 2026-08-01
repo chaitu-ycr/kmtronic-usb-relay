@@ -5,7 +5,7 @@ description = "Python library for KMTronic USB Relay"
 license = { file = "LICENSE" }
 readme = "README.md"
 requires-python = ">=3.10"
-authors = [{ name = "chaitu-ycr", email = "chaitu.ycr@gmail.com" }]
+authors = [{ name = "auto-py-utils", email = "chaitu.ycr@gmail.com" }]
 keywords = ["python", "KMTronic", "USB", "relay", "app"]
 classifiers = [
     "Programming Language :: Python :: 3.10",
@@ -44,9 +44,12 @@ dev = [
 ]
 
 [project.urls]
-homepage = "https://github.com/chaitu-ycr/kmtronic-usb-relay"
-repository = "https://github.com/chaitu-ycr/kmtronic-usb-relay"
-documentation = "https://chaitu-ycr.github.io/kmtronic-usb-relay"
+homepage = "https://github.com/auto-py-utils/kmtronic-usb-relay"
+repository = "https://github.com/auto-py-utils/kmtronic-usb-relay"
+documentation = "https://auto-py-utils.github.io/kmtronic-usb-relay"
+
+[project.scripts]
+kmtronic-usb-relay-four-channel = "kmtronic_usb_relay.four_channel_relay_gui:main"
 
 [tool.uv]
 package = true
