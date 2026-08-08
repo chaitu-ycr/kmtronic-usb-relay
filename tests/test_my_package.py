@@ -44,11 +44,10 @@ def test_turn_off_sends_correct_command(mock_serial_utils):
 
 def test_get_statuses_returns_status_dict(mock_serial_utils):
     """Test that get_statuses returns a dictionary with relay statuses."""
-    mock_serial_utils.send_command.return_value = b'\x01\x00\x01\x00'
+    mock_serial_utils.send.return_value = True
     mock_serial_utils.receive.return_value = b'\x01\x00\x01\x00'
     controller = RelayController("COM4", serial_utils=mock_serial_utils)
-    with patch.object(controller, "_send_relay_command"):
-        statuses = controller.get_statuses()
+    statuses = controller.get_statuses()
     assert isinstance(statuses, dict)
     assert all(k in statuses for k in ["R1", "R2", "R3", "R4"])
 
